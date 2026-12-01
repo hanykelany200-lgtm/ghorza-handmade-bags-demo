@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>غرزة | شنط هاند ميد</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@500;700&family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#1e3b2f;--g2:#2d5645;--rose:#ebc9bf;--paper:#f6f4f0;--ink:#1b1f1c;--mut:#667068;--sf:#e3a72f;--line:#d9d4cb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'IBM Plex Sans Arabic',Tahoma,sans-serif;background:var(--paper);color:var(--ink);line-height:1.8;font-size:1rem}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}button{font-family:inherit}
+:focus-visible{outline:3px solid var(--sf);outline-offset:2px}
+.w{width:min(1180px,92%);margin-inline:auto}
+h1,h2,h3,.logo{font-family:'El Messiri','IBM Plex Sans Arabic',serif;line-height:1.3}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);color:var(--g)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 28px;border-radius:50px;font-weight:700;font-size:1rem;border:2px solid transparent;cursor:pointer;transition:.2s}
+.b1{background:var(--sf);color:var(--ink)}.b1:hover{background:#f0b942}
+.b2{border-color:currentColor;color:inherit;background:none}.b2:hover{background:rgba(255,255,255,.12)}
+.b3{background:var(--g);color:#fff}.b3:hover{background:var(--g2)}
+.wa{background:#25d366;color:#fff;width:100%}
+.top{background:var(--ink);color:#e8e4dc;text-align:center;font-size:.85rem;padding:5px 10px}.top b{color:var(--sf)}
+header{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:2px dashed var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px;gap:12px}
+.logo{font-size:1.9rem;font-weight:700;color:var(--g)}
+nav ul{display:flex;gap:28px;list-style:none;font-weight:500}nav a:hover{color:var(--g2);text-decoration:underline;text-decoration-style:dashed;text-underline-offset:6px}
+.ib{position:relative;background:none;border:2px solid var(--g);color:var(--g);height:42px;padding:0 18px;border-radius:50px;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:8px}
+.ib:hover{background:var(--g);color:#fff}
+.ib span{background:var(--sf);color:var(--ink);border-radius:50px;min-width:22px;height:22px;display:grid;place-items:center;font-size:.8rem}
+.mb0{display:none;background:none;border:0;font-size:1.6rem;color:var(--g);cursor:pointer}
+.hero{background:var(--g);color:#f3efe7;padding:64px 0 90px;overflow:hidden}
+.hg{display:grid;grid-template-columns:1.15fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:700;margin-bottom:16px;animation:in .9s both}
+.hero p{max-width:470px;color:#cfd9d2;font-size:1.1rem}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.arch{position:relative;max-width:420px;margin-inline:auto;width:calc(100% - 28px)}
+.arch img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 28px 28px;animation:in 1s .15s both}
+.arch::after{content:"";position:absolute;inset:-14px;border:2.5px dashed var(--sf);border-radius:999px 999px 40px 40px;pointer-events:none}
+.tag{position:absolute;bottom:34px;inset-inline-start:-34px;background:var(--rose);color:var(--ink);padding:10px 18px 10px 26px;font-weight:700;clip-path:polygon(14px 0,100% 0,100% 100%,14px 100%,0 50%);z-index:2}
+.tag small{display:block;font-weight:400;font-size:.8rem}
+@keyframes in{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:2px dashed var(--line)}
+.trust div{padding:22px 14px;text-align:center;font-weight:500;border-inline-start:2px dashed var(--line)}.trust div:first-child{border:0}
+.about{padding:84px 0}
+.ag{display:grid;grid-template-columns:1fr 1.1fr;gap:60px;align-items:center}
+.ag img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:28px 28px 220px 28px}
+.ag p{color:var(--mut);margin:12px 0 22px;max-width:520px}
+.vals div{padding:14px 0;border-top:2px dashed var(--line)}.vals b{color:var(--g)}.vals span{color:var(--mut);display:block;font-size:.93rem}
+.shop{background:#fff;padding:84px 0;border-block:2px dashed var(--line)}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:16px;flex-wrap:wrap;margin-bottom:32px}
+.ctl{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.chip{padding:6px 18px;border-radius:50px;border:1.5px solid var(--g);background:none;color:var(--g);font-weight:500;cursor:pointer}
+.chip.on,.chip:hover{background:var(--g);color:#fff}
+select{padding:8px 14px;border:1.5px solid var(--line);border-radius:50px;background:var(--paper);font-family:inherit;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px 28px}
+.card{display:flex;flex-direction:column;gap:12px}
+.ph{position:relative;cursor:pointer;padding:8px;border:2px dashed var(--line);border-radius:140px 140px 22px 22px;transition:.25s}
+.card:hover .ph{border-color:var(--sf)}
+.ph img{width:100%;aspect-ratio:1/1.1;object-fit:cover;border-radius:132px 132px 15px 15px;background:var(--rose)}
+.ph .q{position:absolute;bottom:20px;inset-inline-end:20px;width:46px;height:46px;border-radius:50%;border:0;background:var(--sf);font-size:1.5rem;font-weight:700;cursor:pointer}
+.bd{position:absolute;top:22px;inset-inline-start:50%;transform:translateX(50%);background:var(--g);color:#fff;font-size:.78rem;padding:1px 14px;border-radius:50px;white-space:nowrap}
+.card h3{font-size:1.25rem;color:var(--g);cursor:pointer;text-align:center}
+.meta{display:flex;justify-content:center;align-items:center;gap:12px;color:var(--mut);font-size:.9rem}
+.sw{display:flex;gap:5px}.sw i{width:14px;height:14px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}
+.price{font-weight:700;color:var(--ink);font-size:1.1rem}.price del{color:#9a9c94;font-weight:400;font-size:.88rem;margin-inline-start:6px}
+.rv{background:var(--rose);padding:80px 0}
+.rg{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:30px}
+.rg blockquote{border-top:3px solid var(--g);padding-top:14px;font-size:1.05rem}.rg cite{display:block;margin-top:8px;font-style:normal;font-weight:700;color:var(--g)}
+footer{background:var(--g);color:#cfd9d2;text-align:center;padding:44px 0}footer .logo{color:#fff}
+.fl{display:flex;gap:20px;justify-content:center;margin:10px 0;flex-wrap:wrap}.fl a:hover{color:var(--sf)}
+.fab{position:fixed;bottom:18px;left:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;display:grid;place-items:center;font-size:1.7rem;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.ov{position:fixed;inset:0;background:rgba(20,30,25,.55);z-index:80;opacity:0;pointer-events:none;transition:.3s}.ov.show{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;bottom:0;left:0;width:min(430px,100%);background:var(--paper);z-index:90;transform:translateX(-105%);transition:.35s;display:flex;flex-direction:column}.drawer.show{transform:none}
+.dh{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:2px dashed var(--line);font-family:'El Messiri';font-weight:700;font-size:1.4rem;color:var(--g)}
+.x{background:none;border:0;font-size:1.4rem;cursor:pointer;color:var(--ink)}
+.items{flex:1;overflow:auto;padding:6px 20px}
+.it{display:grid;grid-template-columns:68px 1fr auto;gap:12px;padding:12px 0;border-bottom:2px dashed var(--line);align-items:center}
+.it img{width:68px;height:68px;border-radius:34px 34px 10px 10px;object-fit:cover}.it b{display:block;line-height:1.4;font-size:.95rem}.it small{color:var(--mut)}
+.qty{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--line);border-radius:50px;padding:0 4px;margin-top:4px;background:#fff}.qty button{background:none;border:0;width:26px;height:26px;font-size:1.1rem;cursor:pointer}
+.rm{background:none;border:0;color:#a8392b;cursor:pointer;font-size:.82rem}
+.df{padding:14px 20px;border-top:2px dashed var(--line);display:grid;gap:9px;background:#fff}
+.df input,.df select{width:100%;padding:10px 14px;border:1.5px solid var(--line);border-radius:12px;font-family:inherit;font-size:.95rem;background:var(--paper)}
+.r2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.ln{display:flex;justify-content:space-between;font-size:.93rem}.ln.t{font-weight:700;font-size:1.2rem;color:var(--g)}.free{font-size:.82rem;color:var(--g2)}
+.empty{text-align:center;color:var(--mut);padding:40px 10px;grid-column:1/-1}
+.modal{position:fixed;inset:0;z-index:95;display:none;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}
+.md{background:var(--paper);border-radius:28px;max-width:860px;width:100%;max-height:92vh;overflow:auto;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:18px;position:relative}
+.md>.ph{cursor:default;align-self:start}.md>.ph:hover{border-color:var(--line)}
+.mi{padding:14px 12px;display:flex;flex-direction:column;gap:10px}.mi h3{font-size:1.7rem;color:var(--g)}
+.mi ul{list-style:none;color:var(--mut)}.mi li{padding:3px 0;border-bottom:2px dashed var(--line)}
+.mx{position:absolute;top:10px;inset-inline-start:12px;z-index:2;width:36px;height:36px;border-radius:50%;background:#fff}
+.cols{display:flex;gap:8px;flex-wrap:wrap}
+.cb{display:flex;align-items:center;gap:7px;padding:4px 14px 4px 10px;border-radius:50px;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:.9rem}.cb i{width:16px;height:16px;border-radius:50%;box-shadow:0 0 0 1px var(--line)}.cb.on{border-color:var(--g);background:var(--rose)}
+.toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:11px 24px;border-radius:50px;z-index:120;transition:.4s}.toast.show{transform:translate(-50%,0)}
+@media(max-width:900px){.hg,.ag,.md{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr);gap:30px 14px}.rg{grid-template-columns:1fr}.trust{grid-template-columns:repeat(2,1fr)}.trust div:nth-child(3){border-inline-start:0}.trust div:nth-child(n+3){border-top:2px dashed var(--line)}.hero{padding:44px 0 70px}}
+@media(max-width:640px){.mb0{display:block}nav ul{position:absolute;top:66px;inset-inline:0;background:var(--paper);flex-direction:column;gap:0;display:none;border-bottom:2px dashed var(--line)}nav ul.open{display:flex}nav li a{display:block;padding:13px 5%}.ph{border-radius:90px 90px 16px 16px;padding:5px}.ph img{border-radius:85px 85px 11px 11px}.card h3{font-size:1rem}.ph .q{width:38px;height:38px;bottom:12px;inset-inline-end:12px}.tag{inset-inline-start:-12px}.about,.shop,.rv{padding:56px 0}}
+</style>
+</head>
+<body>
+<div class="top">شحن مجاني فوق <b>٢٥٠٠ ج.م</b> • الدفع عند الاستلام • كود أول طلب <b>WARD10</b></div>
+<header><div class="w nav">
+  <a href="#top" class="logo">غرزة</a>
+  <nav><ul id="menu"><li><a href="#about">حكايتنا</a></li><li><a href="#shop">المتجر</a></li><li><a href="#reviews">آراء العملاء</a></li></ul></nav>
+  <div style="display:flex;gap:8px;align-items:center"><button class="ib" id="cartBtn">السلة <span id="cartCount">٠</span></button><button class="mb0" id="menuBtn" aria-label="القائمة">☰</button></div>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="w hg">
+  <div>
+    <h1>كل شنطة عليها غرزة من إيدينا</h1>
+    <p>بنخيّط ونطرّز ونضفّر شنطنا واحدة واحدة في ورشتنا. جلد وكروشيه وخوص بتصميمات مش هتلاقيها في أي مكان، وبأعداد محدودة.</p>
+    <div class="cta"><a href="#shop" class="btn b1">تسوقي الموديلات</a><a href="#about" class="btn b2">اعرفي حكايتنا</a></div>
+  </div>
+  <div class="arch"><img data-i="hero" alt="شنطة هاند ميد"><div class="tag">عدد محدود<small>كل موديل ٢٠ قطعة بس</small></div></div>
+</div></section>
+
+<div class="w trust"><div>صناعة يدوية بالكامل</div><div>خامات طبيعية</div><div>استبدال خلال ٧ أيام</div><div>تغليف هدايا مجاني</div></div>
+
+<section class="about" id="about"><div class="w ag">
+  <img data-i="about" alt="ورشة غرزة">
+  <div>
+    <h2>بدأنا بإبرة وخيط وفكرة</h2>
+    <p>غرزة ورشة مصرية صغيرة بدأت بشنطة واحدة اتعملت لهدية. النهاردة بنصمم موديلات جديدة كل شهر، وكل واحدة بتاخد من يوم لتلات أيام شغل. مفيش إنتاج كمي، ومفيش شنطتين زي بعض بالظبط.</p>
+    <div class="vals"><div><b>خامات بنختارها بنفسنا</b><span>جلد طبيعي، قطن مصري، وخوص منسوج يدوياً.</span></div><div><b>تفصيل على ذوقك</b><span>غيّري اللون أو المقاس وكلمينا على واتساب.</span></div><div><b>ضمان عيوب التصنيع</b><span>أي عيب في الخياطة بنصلحه أو نبدّله.</span></div></div>
+  </div>
+</div></section>
+
+<section class="shop" id="shop"><div class="w">
+  <div class="sh"><h2>الموديلات</h2><div class="ctl"><div class="ctl" id="chips"></div><select id="sort" aria-label="ترتيب"><option value="d">الترتيب الافتراضي</option><option value="lo">الأقل سعراً</option><option value="hi">الأعلى سعراً</option></select></div></div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="rv" id="reviews"><div class="w">
+  <h2>اللي قالوه عن غرزة</h2>
+  <div class="rg">
+    <blockquote>الجلد تقيل والخياطة مظبوطة. أحلى من الصور بجد.<cite>منى أحمد، القاهرة</cite></blockquote>
+    <blockquote>طلبت لون مخصوص وجالي زي ما اتفقنا بالظبط، والتوصيل كان سريع.<cite>سارة محمود، الإسكندرية</cite></blockquote>
+    <blockquote>جبتها هدية لصاحبتي والتغليف كان شيك جداً. فرحت بيها.<cite>نورهان علي، المنوفية</cite></blockquote>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="w"><div class="logo" style="font-size:2.2rem">غرزة</div>
+  <div class="fl"><a href="tel:+201000000000">01000000000</a><a href="https://instagram.com/" target="_blank" rel="noopener">إنستجرام</a><a href="https://facebook.com/" target="_blank" rel="noopener">فيسبوك</a></div>
+  <p style="font-size:.85rem">صُنعت بحب في مصر © <span id="yr"></span></p></div></footer>
+<a class="fab" id="waF" target="_blank" rel="noopener" aria-label="واتساب">💬</a>
+
+<div class="ov" id="ov"></div>
+<aside class="drawer" id="drawer" aria-label="السلة">
+  <div class="dh"><span>سلة المشتريات</span><button class="x" data-close aria-label="إغلاق">✕</button></div>
+  <div class="items" id="items"></div>
+  <div class="df" id="df">
+    <div class="r2"><input id="cName" placeholder="الاسم"><input id="cPhone" type="tel" placeholder="رقم الموبايل"></div>
+    <select id="gov"></select><input id="cAddr" placeholder="العنوان بالتفصيل">
+    <div class="r2"><input id="coupon" placeholder="كود الخصم"><button class="btn b3" id="applyC" type="button" style="padding:6px">تطبيق الكود</button></div>
+    <div class="ln"><span>المجموع</span><span id="sub"></span></div>
+    <div class="ln" id="discL" style="display:none"><span>الخصم</span><span id="disc"></span></div>
+    <div class="ln"><span>الشحن</span><span id="ship"></span></div>
+    <div class="free" id="freeMsg"></div>
+    <div class="ln t"><span>الإجمالي</span><span id="tot"></span></div>
+    <button class="btn wa" id="checkout">أرسلي الطلب على واتساب</button>
+  </div>
+</aside>
+<div class="modal" id="modal"><div class="md" id="md"></div></div>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+const WHATSAPP="201000000000";
+const U=id=>`https://images.unsplash.com/${id}?auto=format&fit=crop&w=800&q=80`;
+/* ترتيب الصورة: 1) فولدر images جنب الملف  2) رابط احتياطي  3) رسمة بديلة
+   الأسماء: hero.jpg, about.jpg, bag-1.jpg ... bag-6.jpg */
+const IMG={hero:["images/hero.jpg",U("photo-1548036328-c9fa89d128fa")],about:["images/about.jpg",U("photo-1590874103328-eac38a683ce7")]};
+const PRODUCTS=[
+{id:1,name:"شنطة سلمى جلد طبيعي",cat:"جلد",price:1450,old:1750,tag:"الأكثر طلباً",img:["images/bag-1.jpg",U("photo-1548036328-c9fa89d128fa")],specs:["جلد طبيعي ١٠٠٪","٣٢ × ٢٤ × ١٢ سم","بطانة قماش وجيب سحاب"],colors:[["بني","#8a5a3b"],["أسود","#222"],["بيج","#d8bf9b"]]},
+{id:2,name:"شنطة ليلى كروشيه",cat:"كروشيه",price:650,tag:"جديد",img:["images/bag-2.jpg",U("photo-1566150905458-1bf1fc113f0d")],specs:["خيط قطن مصري","٢٨ × ٢٢ × ١٠ سم","قفل مغناطيس وبطانة"],colors:[["بيج","#e6d3b3"],["وردي","#e7a9b6"],["أخضر","#8aa677"]]},
+{id:3,name:"كروس نور صغيرة",cat:"جلد",price:890,img:["images/bag-3.jpg",U("photo-1591561954557-26941169b49e")],specs:["جلد صناعي فاخر","٢٠ × ١٥ × ٧ سم","سلسلة وحزام قابل للفك"],colors:[["أسود","#222"],["عسلي","#b87a45"],["أحمر","#9d2d2d"]]},
+{id:4,name:"شنطة سما خوص دائرية",cat:"خوص",price:720,old:850,tag:"خصم",img:["images/bag-4.jpg","https://images.pexels.com/photos/1103511/pexels-photo-1103511.jpeg?auto=compress&w=800",U("photo-1594223274512-ad4803739b7c")],specs:["خوص طبيعي منسوج","٣٠ × ٢٨ × ١٠ سم","مقبض جلد وبطانة"],colors:[["طبيعي","#d2b27f"],["أبيض","#f1ece3"]]},
+{id:5,name:"توت هنا قماش مطرز",cat:"قماش",price:540,img:["images/bag-5.jpg",U("photo-1547949003-9792a18a2601")],specs:["كانفاس سميك","٤٠ × ٣٥ × ١٢ سم","تطريز يدوي وجيب داخلي"],colors:[["كريمي","#efe4d0"],["كحلي","#2c3e5c"],["زيتي","#6f7550"]]},
+{id:6,name:"شنطة ظهر روح جلد",cat:"جلد",price:1690,tag:"إصدار محدود",img:["images/bag-6.jpg",U("photo-1553062407-98eeb64c6a62")],specs:["جلد طبيعي معالج","٣٠ × ٣٦ × ١٣ سم","جيب لابتوب وسحاب YKK"],colors:[["بني","#6e4529"],["أسود","#222"]]}
+];
+const GOV=[["القاهرة / الجيزة",50],["الإسكندرية",60],["الدلتا",65],["القناة وسيناء",75],["الصعيد",80],["محافظات أخرى",70]];
+const FREE_AT=2500,COUPONS={WARD10:.1};
+
+const $=i=>document.getElementById(i),fmt=n=>Math.round(n).toLocaleString("ar-EG")+" ج.م",ar=n=>n.toLocaleString("ar-EG");
+const svg=c=>"data:image/svg+xml;charset=utf-8,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#ebc9bf"/><path d="M140 150c0-70 120-70 120 0" fill="none" stroke="${c}" stroke-width="14" stroke-linecap="round"/><rect x="85" y="150" width="230" height="170" rx="26" fill="${c}"/><circle cx="200" cy="215" r="12" fill="#e3a72f"/></svg>`);
+function setImg(el,list,c="#1e3b2f"){let i=0;const t=()=>{el.src=i<list.length?list[i++]:svg(c);if(i>list.length)el.onerror=null};el.onerror=t;t()}
+function toast(m){const t=$("toast");t.textContent=m;t.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>t.classList.remove("show"),2200)}
+const st={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let cart=st.get("cart",[]),cat="الكل",disc=0;
+const P=id=>PRODUCTS.find(p=>p.id===id);
+document.querySelectorAll("[data-i]").forEach(e=>setImg(e,IMG[e.dataset.i]));
+$("yr").textContent=new Date().getFullYear();$("waF").href="https://wa.me/"+WHATSAPP;
+$("menuBtn").onclick=()=>$("menu").classList.toggle("open");$("menu").onclick=()=>$("menu").classList.remove("open");
+
+function chips(){const b=$("chips");b.innerHTML="";["الكل",...new Set(PRODUCTS.map(p=>p.cat))].forEach(c=>{const x=document.createElement("button");x.className="chip"+(c===cat?" on":"");x.textContent=c;x.onclick=()=>{cat=c;chips();render()};b.appendChild(x)})}
+function render(){
+  const s=$("sort").value;let l=PRODUCTS.filter(p=>cat==="الكل"||p.cat===cat);
+  if(s==="lo")l.sort((a,b)=>a.price-b.price);if(s==="hi")l.sort((a,b)=>b.price-a.price);
+  const g=$("grid");g.innerHTML="";
+  l.forEach(p=>{const c=document.createElement("article");c.className="card";
+    c.innerHTML=`<div class="ph">${p.tag?`<span class="bd">${p.tag}</span>`:""}<img alt="${p.name}" loading="lazy"><button class="q" aria-label="أضيفي للسلة">+</button></div><h3>${p.name}</h3><div class="meta"><div class="sw">${p.colors.map(x=>`<i style="background:${x[1]}"></i>`).join("")}</div><div class="price">${fmt(p.price)}${p.old?`<del>${fmt(p.old)}</del>`:""}</div></div>`;
+    setImg(c.querySelector("img"),p.img,p.colors[0][1]);
+    c.querySelector(".ph").onclick=c.querySelector("h3").onclick=()=>openModal(p);
+    c.querySelector(".q").onclick=e=>{e.stopPropagation();add(p.id,p.colors[0][0],1)};
+    g.appendChild(c)});
+}
+$("sort").onchange=render;
+
+function openModal(p){
+  let col=p.colors[0][0],n=1;const m=$("md");
+  m.innerHTML=`<button class="x mx" data-close aria-label="إغلاق">✕</button><div class="ph"><img alt="${p.name}"></div><div class="mi"><h3>${p.name}</h3><div class="price" style="font-size:1.5rem">${fmt(p.price)}${p.old?`<del>${fmt(p.old)}</del>`:""}</div><ul>${p.specs.map(s=>`<li>${s}</li>`).join("")}</ul><b>اللون</b><div class="cols">${p.colors.map((c,i)=>`<button class="cb ${i?"":"on"}" data-c="${c[0]}"><i style="background:${c[1]}"></i>${c[0]}</button>`).join("")}</div><b>الكمية</b><div class="qty" style="width:fit-content"><button id="mn">−</button><span id="mq">١</span><button id="mp">+</button></div><button class="btn b3" id="mAdd">أضيفي للسلة</button></div>`;
+  setImg(m.querySelector("img"),p.img,p.colors[0][1]);
+  m.querySelectorAll(".cb").forEach(b=>b.onclick=()=>{m.querySelectorAll(".cb").forEach(x=>x.classList.remove("on"));b.classList.add("on");col=b.dataset.c});
+  $("mn").onclick=()=>{n=Math.max(1,n-1);$("mq").textContent=ar(n)};$("mp").onclick=()=>{n=Math.min(10,n+1);$("mq").textContent=ar(n)};
+  $("mAdd").onclick=()=>{add(p.id,col,n);closeAll()};
+  $("modal").classList.add("show");$("ov").classList.add("show");
+}
+
+function add(id,color,n){const k=id+"|"+color,it=cart.find(x=>x.k===k);it?it.n=Math.min(10,it.n+n):cart.push({k,id,color,n});save();toast("اتضافت للسلة")}
+function save(){st.set("cart",cart);drawCart()}
+function totals(){const sub=cart.reduce((s,x)=>s+P(x.id).price*x.n,0),d=sub*disc,ship=!cart.length||sub-d>=FREE_AT?0:GOV[$("gov").value][1];return{sub,d,ship,tot:sub-d+ship}}
+function drawCart(){
+  $("cartCount").textContent=ar(cart.reduce((s,x)=>s+x.n,0));
+  const b=$("items");b.innerHTML="";$("df").style.display=cart.length?"grid":"none";
+  if(!cart.length){b.innerHTML='<div class="empty">السلة فاضية.<br><a href="#shop" data-close style="color:var(--g);font-weight:700;text-decoration:underline">اختاري شنطتك الأولى</a></div>';return}
+  cart.forEach(x=>{const p=P(x.id),d=document.createElement("div");d.className="it";
+    d.innerHTML=`<img alt=""><div><b>${p.name}</b><small>${x.color}</small><br><div class="qty"><button aria-label="أقل">−</button><span>${ar(x.n)}</span><button aria-label="أكثر">+</button></div></div><div style="text-align:left"><b>${fmt(p.price*x.n)}</b><br><button class="rm">حذف</button></div>`;
+    setImg(d.querySelector("img"),p.img,p.colors[0][1]);
+    const[m,pl]=d.querySelectorAll(".qty button");
+    m.onclick=()=>{x.n>1?x.n--:cart=cart.filter(y=>y!==x);save()};pl.onclick=()=>{x.n=Math.min(10,x.n+1);save()};
+    d.querySelector(".rm").onclick=()=>{cart=cart.filter(y=>y!==x);save()};b.appendChild(d)});
+  const t=totals();$("sub").textContent=fmt(t.sub);$("ship").textContent=t.ship?fmt(t.ship):"مجاني";$("tot").textContent=fmt(t.tot);
+  $("discL").style.display=t.d?"flex":"none";$("disc").textContent="− "+fmt(t.d);
+  const left=FREE_AT-(t.sub-t.d);$("freeMsg").textContent=left>0?`ضيفي ${fmt(left)} والشحن يبقى مجاني`:"الشحن مجاني على طلبك";
+}
+GOV.forEach((g,i)=>$("gov").add(new Option(`${g[0]} (شحن ${fmt(g[1])})`,i)));$("gov").onchange=drawCart;
+$("applyC").onclick=()=>{const c=COUPONS[$("coupon").value.trim().toUpperCase()];disc=c||0;toast(c?"تم تطبيق الخصم":"الكود غير صحيح، جربي تاني");drawCart()};
+$("checkout").onclick=()=>{
+  const n=$("cName").value.trim(),ph=$("cPhone").value.trim(),a=$("cAddr").value.trim();
+  if(!n||!/^[0-9+\s]{10,15}$/.test(ph)||!a){toast("اكتبي الاسم ورقم الموبايل والعنوان");return}
+  const t=totals(),L=cart.map((x,i)=>`${i+1}) ${P(x.id).name} | ${x.color} | ×${x.n} = ${fmt(P(x.id).price*x.n)}`).join("\n");
+  const msg=`مرحباً، عايز/ة أطلب من غرزة 🛍️\n\n${L}\n\nالمجموع: ${fmt(t.sub)}${t.d?`\nالخصم: ${fmt(t.d)}`:""}\nالشحن (${GOV[$("gov").value][0]}): ${t.ship?fmt(t.ship):"مجاني"}\nالإجمالي: ${fmt(t.tot)}\n\nالاسم: ${n}\nالموبايل: ${ph}\nالعنوان: ${a}`;
+  window.open("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(msg),"_blank");
+};
+$("cartBtn").onclick=()=>{drawCart();$("drawer").classList.add("show");$("ov").classList.add("show")};
+function closeAll(){$("drawer").classList.remove("show");$("modal").classList.remove("show");$("ov").classList.remove("show")}
+$("ov").onclick=closeAll;
+document.addEventListener("click",e=>{if(e.target.closest("[data-close]")||e.target===$("modal"))closeAll()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape")closeAll()});
+chips();render();drawCart();
+</script>
+</body>
+</html>
